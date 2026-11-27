@@ -95,13 +95,13 @@ export default function Contact() {
 
             <div className="flex flex-col gap-5 mt-2">
               <a
-                href="mailto:domimguesf225@gmail.com"
+                href="mailto:contacto@franciscodominguez.dev"
                 className="flex items-center gap-4 group w-max"
               >
                 <div className="w-12 h-12 rounded-xl bg-sky-200/10 flex items-center justify-center text-sky-300 group-hover:bg-sky-300 group-hover:text-neutral-900 transition-colors shadow-lg shadow-sky-300/5">
                   <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" /></svg>
                 </div>
-                <span className="text-gray-300 group-hover:text-white transition-colors">domimguesf225@gmail.com</span>
+                <span className="text-gray-300 group-hover:text-white transition-colors">contacto@franciscodominguez.dev</span>
               </a>
 
               <a
